@@ -1,0 +1,113 @@
+.weather {
+  place-self: center;
+  padding: 30px;
+  border-radius: 30px;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 80vh; /* Optional: full height for better bg coverage */
+  color: white; /* For contrast with dark/light backgrounds */
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.7); /* Improves readability */
+}
+
+/* Keep your search bar styling */
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px; /* Add space below search bar */
+}
+
+.search-bar input {
+  padding-left: 25px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  height: 50px;
+  font-size: 18px;
+  color: #626262;
+  background: #ebfffc;
+  width: 250px; /* Optional: set width */
+}
+
+.search-bar img {
+  width: 50px;
+  padding: 15px;
+  cursor: pointer;
+  border-radius: 50%;
+  background: #ebfffc;
+}
+
+/* Weather icon styling */
+.weather-icon {
+  width: 100px;
+  height: 100px;
+  margin: 20px 0;
+}
+
+/* Temperature styling */
+.temperature {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+/* Location styling */
+.location {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+/* Weather data container */
+.weather-data {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 300px;
+  margin-top: 20px;
+}
+
+/* Column styling */
+.col {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+.col img {
+  width: 30px;
+  height: 30px;
+}
+
+.col div p {
+  font-size: 20px;
+  margin: 0;
+}
+
+.col div span {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* Error & Loading Messages */
+.error-message {
+  color: #ff4d4d;
+  margin-top: 10px;
+  font-weight: 500;
+  background: rgba(255,255,255,0.2);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.loading {
+  color: #6a5acd;
+  margin-top: 20px;
+  font-style: italic;
+}
