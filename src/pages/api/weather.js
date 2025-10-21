@@ -1,5 +1,6 @@
 // src/pages/api/weather.js
 export default async function handler(req, res) {
+  console.log('API called with city:', req.query.city); // ← Add this line
   const { city } = req.query;
 
   if (!city) {
